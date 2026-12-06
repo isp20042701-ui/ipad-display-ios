@@ -1,0 +1,24 @@
+name: IpadDisplay
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    iOS: "12.0"
+targets:
+  IpadDisplay:
+    type: application
+    platform: iOS
+    deploymentTarget: "12.0"
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.ipaddisplay
+        PRODUCT_NAME: IpadDisplay
+        INFOPLIST_FILE: Sources/Info.plist
+        SWIFT_VERSION: "5.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "12.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_BITCODE: NO
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
